@@ -52,3 +52,4 @@ jobs:
         with:
           name: hosted-pub-utilities-desktop-android
           path: repository-town/audit/pub-utilities/
+          retention-days: 3
