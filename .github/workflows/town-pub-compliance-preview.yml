@@ -65,6 +65,7 @@ jobs:
 
       - name: Preserve pub gameplay screenshots
         uses: actions/upload-artifact@v4
+          retention-days: 3
         with:
           name: pub-compliance-desktop-android
           path: source/repository-town/audit/pub/

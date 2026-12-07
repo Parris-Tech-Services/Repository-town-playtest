@@ -58,6 +58,7 @@ jobs:
       - name: Upload QA browser evidence even if failed
         if: always()
         uses: actions/upload-artifact@v4
+          retention-days: 3
         with:
           name: pub-envelope-desktop-android
           path: source/repository-town/audit/pub-utilities/

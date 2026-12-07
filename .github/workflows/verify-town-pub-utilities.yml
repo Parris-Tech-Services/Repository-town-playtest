@@ -48,6 +48,7 @@ jobs:
           npx playwright install --with-deps chromium
           node tests/pub-utilities-browser.mjs
       - uses: actions/upload-artifact@v4
+          retention-days: 3
         if: always()
         with:
           name: hosted-pub-utilities-desktop-android
