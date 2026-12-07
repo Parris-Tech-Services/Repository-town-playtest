@@ -56,3 +56,4 @@ jobs:
         with:
           name: hosted-pub-compliance-desktop-android
           path: repository-town/audit/pub/completion/
+          retention-days: 3
